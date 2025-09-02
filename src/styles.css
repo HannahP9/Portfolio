@@ -1,0 +1,14 @@
+:root {
+  --background-dark: #12121e;
+  --container-dark: #1f1f32;
+  --primary-purple: #8a2be2;
+  --accent-light: #d4c1f9;
+  --text-light: #f5f5f5;
+  --box-shadow-dark: rgba(0, 0, 0, 0.4);
+}
+
+body {
+  background-color: var(--background-dark)var(--background-dark);
+  color: var(--text-light);
+  font-family: 'Poppins', sans-serif;
+}

@@ -1,0 +1,32 @@
+.all {
+    background-color: rgb(189, 139, 189); 
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.about-me-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-me-card {
+  background-color: var(--container-dark);
+  border-radius: 2rem;
+  padding: 3rem;
+  box-shadow: 0 10px 20px var(--box-shadow-dark);
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+.about-me-card h2 {
+  color: var(--primary-purple);
+  font-weight: bold;
+}
+
+.about-me-card h3 {
+  color: var(--accent-light);
+}

@@ -1,0 +1,23 @@
+.navbar {
+  background-color: var(--background-dark);
+  padding: 1.5rem 1rem;
+}
+
+.navbar-brand {
+  color: var(--primary-purple);
+  font-weight: bold;
+  font-size: 1.75rem;
+}
+
+.navbar .nav-link {
+  color: var(--accent-light);
+  font-size: 1.1rem; 
+}
+
+.navbar .nav-link:hover {
+  color: #d4c19c;
+}
+footer {
+    background-color: var(--background-dark);
+    color:  rgb(189, 139, 189);
+}
